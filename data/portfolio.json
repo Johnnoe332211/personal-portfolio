@@ -1,0 +1,102 @@
+{
+  "personalInfo": {
+    "name": "John Noe O. Gonzales",
+    "shortName": "JOHN",
+    "role": "Student developer",
+    "location": "Butuan City, Philippines",
+    "greeting": "Hello, I’m",
+    "tagline": "I’m a third-year Web Systems and Technologies student learning to build useful things for the web. I’m still figuring things out, one project and one centered div at a time.",
+    "profileImage": "images/profile.jfif",
+    "profileImageAlt": "Portrait of John Noe O. Gonzales",
+    "heroCallToAction": "Explore my work",
+    "contactLinkLabel": "Say hello",
+    "studyLine": "Currently studying: Web Systems and Technologies at Caraga State University",
+    "artCaption": "Learning in public",
+    "artIssue": "Issue no. 01",
+    "heroNote": "Curiosity\nover shortcuts",
+    "aboutHeading": "A student, a screen,\nand plenty to learn.",
+    "about": [
+      "I’m John Noe, a third-year student at Caraga State University, studying Web Systems and Technologies. I got interested in development through the small challenges of making a page work and look the way I imagined.",
+      "I’m learning JavaScript and practicing the foundations of web development. I enjoy trying things out, solving layout problems, and understanding why the code works.",
+      "I want to become more confident at writing and explaining my code. This portfolio is a place to share real class exercises and projects as I complete them."
+    ],
+    "openTo": "Learning, class projects, and collaboration"
+  },
+  "siteCopy": {
+    "skillsHeading": "Tools I’m getting\ncomfortable with.",
+    "skillsIntro": "A growing toolkit I use to build responsive pages and practical web projects.",
+    "projectsHeading": "Projects, prototypes,\nand practice.",
+    "projectsAside": "A few things I’m making\nwhile learning by doing.",
+    "educationHeading": "Where I’m\nlearning.",
+    "contactPrompt": "Have a question, idea, or opportunity?",
+    "contactHeading": "Let’s talk.",
+    "contactMessage": "I’m happy to hear from people who want to talk about projects, learning, or working together.",
+    "footerStatement": "Made while learning."
+  },
+  "email": "johnnoe.gonzales@carsu.edu.ph",
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Johnnoe332211"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/john-noe-gonzales-988869454/"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Web foundations",
+      "items": ["HTML5", "CSS3", "JavaScript"]
+    },
+    {
+      "category": "Programming languages",
+      "items": ["Java", "Python", "C"]
+    },
+    {
+      "category": "Tools & workflow",
+      "items": ["Visual Studio Code", "Visual Studio", "CodeBlocks"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Web Systems and Technologies",
+      "dates": "Third year ",
+      "description": "Studying web development and related computing subjects."
+    }
+  ],
+  "projects": [
+    {
+      "title": "This is simple calculator",
+      "description": "A browser-based calculator with basic arithmetic, a light and dark theme toggle, and saved calculation history.",
+      "image": "images/calculator.png",
+      "imageAlt": "Screenshot of the calculator project showing its keypad, theme toggle, and calculation history.",
+      "category": "Class exercise",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "year": "2026",
+      "link": "https://github.com/Johnnoe332211/Calculator"
+    },
+    {
+      "title": "Student Records Viewer",
+      "description": "A JSON-powered student records page with search, program and year filters, sorting, and pagination.",
+      "image": "images/student-records-project.png",
+      "imageAlt": "Screenshot of the Student Records Viewer with search, program and year filters, and a sortable records table.",
+      "category": "Prototype",
+      "technologies": ["HTML", "CSS", "JavaScript", "JSON"],
+      "year": "2026",
+      "link": "https://github.com/Johnnoe332211/Student-Record-Viewer"
+    },
+    {
+      "title": "MineSafe Workforce Management",
+      "description": "A Nuxt 3 classroom prototype for employee records, attendance, time tracking, and payroll. It uses a JSON Server mock API and client-side roles, so it is not production-ready.",
+      "image": "images/project3.svg",
+      "imageAlt": "Screenshot of the MineSafe login page with its sign-in form and workspace status.",
+      "category": "Class prototype",
+      "technologies": ["Nuxt 3", "Vue 3", "TypeScript", "JSON Server"],
+      "year": "2026",
+      "link": "https://github.com/Johnnoe332211/minesafe-nuxt"
+    }
+  ],
+  "templateNotice": "A collection of class projects and prototypes that reflect my progress as a web developer."
+}
