@@ -50,14 +50,14 @@ button { color: inherit; font: inherit; }
 .eyebrow, .section-label, .project-topline, .contact-topline, .art-caption, .project-index, .meta-label, .education-dates, .skill-number, .template-notice, .filter-button, .project-category {
   font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: .075em; text-transform: uppercase;
 }
-.hero { position: relative; display: grid; min-height: 565px; grid-template-columns: 1.08fr .92fr; align-items: center; padding-top: 37px; padding-bottom: 82px; }
-.hero-copy { position: relative; z-index: 1; padding: 0 0 14px 5.2%; }
+.hero { position: relative; display: grid; min-height: 565px; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; padding-top: 37px; padding-bottom: 82px; }
+.hero-copy { position: relative; z-index: 1; min-width: 0; padding: 0 0 14px 5.2%; }
 .eyebrow { display: flex; align-items: center; gap: 9px; margin: 0 0 25px; color: var(--muted); }
 .status-dot { width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: #688367; }
 .eyebrow-divider { color: #aaa59a; }
 h1, h2, h3, p { margin-top: 0; }
 .hero h1 { margin-bottom: 20px; font-family: var(--serif); font-size: clamp(50px, 6vw, 75px); font-weight: 400; letter-spacing: -.065em; line-height: .99; }
-.hero-name { white-space: nowrap; }
+.hero-name { white-space: normal; }
 .accent-period { color: var(--accent); }
 .hero-intro { max-width: 405px; margin-bottom: 28px; color: var(--muted); font-size: 15px; line-height: 1.8; }
 .hero-actions { display: flex; align-items: center; gap: 25px; }
